@@ -1,0 +1,21 @@
+
+body {
+    font-family: Arial;
+}
+
+h2 {
+    color: blue;
+    text-align: center;
+}
+
+h3 {
+    color: green;
+}
+
+p {
+    font-size: 16px;
+}
+
+footer {
+    text-align: center;
+}
